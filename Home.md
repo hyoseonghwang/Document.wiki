@@ -1,10 +1,10 @@
 ### remote FTP File이 존재하는지 확인하는 문
-FTPFile remoteFile = ftpClient.mlistFile(remoteFilePath);
-			if (remoteFile == null)
-			{
-				msg = remoteFilePath  + "디렉토리가 존재하지 않습니다.";
-				throw new Exception(msg);
-			}
+ FTPFile remoteFile = ftpClient.mlistFile(remoteFilePath);
+  if (remoteFile == null)
+  {
+    msg = remoteFilePath  + "디렉토리가 존재하지 않습니다.";
+    throw new Exception(msg);
+  }
 			
 
 
